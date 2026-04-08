@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "FANLIGHT DECO DOLL",
+        "price": 99,
+        "img": "image/FANLIGHT DECO DOLL.png"
+    },
+    {
+        "id": 2,
+        "name": "MINI BROCHURE SET",
+        "price": 69,
+        "img": "image/MINI BROCHURE SET.png"
+    },
+    {
+        "id": 3,
+        "name": "MONITOR JUNIOR DOLL",
+        "price": 129,
+        "img": "image/MONITOR JUNIOR DOLL.png"
+    },
+    {
+        "id": 4,
+        "name": "RED HARE JUNIOR DOLL KEYRING",
+        "price": 129,
+        "img": "image/RED HARE JUNIOR DOLL KEYRING.png"
+    }
+]

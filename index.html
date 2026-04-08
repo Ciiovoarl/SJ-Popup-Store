@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SJ Pop-up Store | Sapphire Blue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>SJ MARKET GRAND OPENNING <span>Pop-up Store</span></h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="products">
+            <h2 class="section-title">PRODUCT LIST</h2>
+            <div class="product-grid" id="product-list">
+                </div>
+        </section>
+
+        <section id="cart">
+            <h2 class="section-title">CART</h2>
+            <div class="cart-container">
+                <table id="cart-table">
+                    <thead>
+                        <tr>
+                            <th>ITEM</th>
+                            <th>PRICE</th>
+                            <th>QUANTITY</th>
+                            <th>ACTION</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cart-items"></tbody>
+                </table>
+                <div class="cart-summary">
+                    <h3>TOTAL: <span class="price-tag">¥<span id="total-price">0</span></span></h3>
+                    <button class="checkout-btn">CHECK OUT</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
